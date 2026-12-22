@@ -2,20 +2,14 @@ import "@fontsource/press-start-2p";
 import "./globals.css";
 
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist } from "next/font/google";
 import type { ReactNode } from "react";
 
-import { siteUrl } from "./_lib/content";
+import { birthTimeZone, siteUrl } from "./_lib/content";
 
 const sans = Geist({
   subsets: ["latin"],
   variable: "--font-sans",
-  display: "swap"
-});
-
-const mono = Geist_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
   display: "swap"
 });
 
@@ -50,8 +44,10 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#0b090a"
+  themeColor: "#2b1622"
 };
+
+const roomScript = `if(new Date().toLocaleDateString("en-US",{timeZone:"${birthTimeZone}",weekday:"short"})[0]==="S")document.documentElement.dataset.room="day"`;
 
 type RootLayoutProps = {
   children: ReactNode;
@@ -59,8 +55,11 @@ type RootLayoutProps = {
 
 export default function RootLayout({ children }: RootLayoutProps) {
   return (
-    <html lang="en" className={`${sans.variable} ${mono.variable}`}>
-      <body>{children}</body>
+    <html lang="en" className={sans.variable} suppressHydrationWarning>
+      <body>
+        <script dangerouslySetInnerHTML={{ __html: roomScript }} />
+        {children}
+      </body>
     </html>
   );
 }
