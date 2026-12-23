@@ -2,7 +2,7 @@ import type { IconName } from "../_components/dot-icon";
 
 export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://janiqwa.dev";
 export const contactEmail = "contact@jano.eu.org";
-export const githubUrl = "https://github.com/Janlxrd";
+export const githubUrl = "https://github.com/janiqwa";
 export const birthDate = { year: 2007, month: 7, day: 12 };
 export const birthTimeZone = "Europe/Bratislava";
 
