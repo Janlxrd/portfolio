@@ -37,12 +37,6 @@ export const projects: Project[] = [
     description: "Runs code you don't trust, in 13 languages. Rewritten from Python to Rust",
     icon: "box",
     href: `${githubUrl}/nsbox`
-  },
-  {
-    name: "homarr-custom-widgets",
-    description: "Widgets for my home dashboard",
-    icon: "sun",
-    href: `${githubUrl}/homarr-custom-widgets`
   }
 ];
 
