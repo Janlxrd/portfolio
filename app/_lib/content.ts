@@ -21,6 +21,12 @@ export const projects: Project[] = [
     href: "https://vantix.top"
   },
   {
+    name: "Oxide",
+    description: "Fast Windows app for Nuvio, written in Rust",
+    icon: "play",
+    href: `${githubUrl}/Oxide`
+  },
+  {
     name: "network-scanner",
     description: "Finds every device on your home network",
     icon: "net",
@@ -28,7 +34,7 @@ export const projects: Project[] = [
   },
   {
     name: "nsbox",
-    description: "Runs code you don't trust. Based on snekbox",
+    description: "Runs code you don't trust, in 13 languages. Rewritten from Python to Rust",
     icon: "box",
     href: `${githubUrl}/nsbox`
   },
@@ -46,12 +52,6 @@ export const oldProjects: Project[] = [
     description: "USB prank that rickrolls you on repeat",
     icon: "duck",
     href: `${githubUrl}/ducky-vbs-rickroll`
-  },
-  {
-    name: "Kahoot-Flood-Discord-Bot",
-    description: "Fills a Kahoot game with bots",
-    icon: "ask",
-    href: `${githubUrl}/Kahoot-Flood-Discord-Bot`
   },
   {
     name: "CrapBot",
